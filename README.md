@@ -3,9 +3,9 @@
   <h1>PopNine</h1>
   <h3>Make your memories pop.</h3>
   <p>Turn 4–12 photos into a playful 2.5D collage with lacquered frames, pop-out subjects, and a blind-box collectible.</p>
-  <p><b>Local-first</b> · <b>No account</b> · <b>PNG export</b> · <b>English / 中文 / 日本語 documentation</b></p>
+  <p><b>Copyable prompts</b> · <b>Bring your own AI</b> · <b>Local compositor included</b> · <b>English / 中文 / 日本語 documentation</b></p>
   <p><b>English</b> | <a href="README.zh-CN.md">简体中文</a> | <a href="README.ja.md">日本語</a></p>
-  <p><a href="https://zeyushawn.github.io/popnine/"><b>Open PopNine Studio ↗</b></a></p>
+  <p><a href="https://zeyushawn.github.io/popnine/"><b>Open PopNine demo &amp; prompt guide ↗</b></a></p>
 </div>
 
 <div align="center">
@@ -14,11 +14,17 @@
 
 ## What is PopNine?
 
-Your memories deserve more than a uniform nine-square grid. PopNine balances an asymmetric Bento layout around one central toy, using the actual pixels of your photos. A deterministic composition engine scores visual weight, detail and aspect ratio; foreground outlines create layered, out-of-bounds depth. The default experience runs entirely in your browser. An optional local backend accepts your own configured multimodal and image-model endpoints.
+Your memories deserve more than a uniform nine-square grid. PopNine balances an asymmetric Bento layout around one central toy, using the actual pixels of your photos. A deterministic composition engine scores visual weight, detail and aspect ratio; foreground outlines create layered, out-of-bounds depth. The public website showcases the example and assembles ready-to-copy prompts for your own multimodal image-generation model. No photo upload, model calls, or payment on the website. The original browser-local compositor and optional local AI adapter remain in this repository.
 
 > **Version 0.1** is a working 2.5D compositor, not true stereoscopic 3D. Local composition uses image statistics and heuristic subject extraction; semantic vision and individualized generated character art require configured model endpoints. The bundled cat and nine sample images are synthetic demonstration assets, not the creator's personal photographs.
 
-## Try it locally
+## Use your own image model
+
+1. Open the [demo and prompt guide](https://zeyushawn.github.io/popnine/), select 4–12 photos, a theme, title, palette, and prompt language.
+2. Copy the prompt. In your own image-generation service that supports multiple references, upload the original photos and paste the prompt in the same conversation.
+3. Request one poster, check all photos and identities, and refine as needed. The model may alter source pixels; quality, input limits, and fees depend on your provider. PopNine itself generates only text with zero model calls.
+
+## Run the original local compositor
 
 ```sh
 git clone https://github.com/zeyuShawn/popnine.git
@@ -26,7 +32,7 @@ cd popnine
 python3 serve.py
 ```
 
-Open **http://127.0.0.1:8765**. Or serve the static files with `python3 -m http.server 8765` for the offline/local-composition mode. No npm installation required.
+Open **http://127.0.0.1:8765/studio.html**. Or serve the static files with `python3 -m http.server 8765` for the offline/local-composition mode. No npm installation required.
 
 1. Start with the built-in example or upload 4–12 JPG, PNG or WebP files.
 2. Choose a theme, center title, palette, and depth.
@@ -69,7 +75,7 @@ The original image is the base layer; no full-scene regeneration. See [architect
 
 ## Privacy and transparency
 
-Static mode never sends the user's original photos to a server. It keeps them in memory, does not store identifiers or EXIF metadata, and emits a new PNG through Canvas. Optional AI mode is explicitly opt-in; it sends resized images to the configured provider, which may have its own data retention terms. Do not publish source photos without permission.
+The public guide never receives photos or calls an AI model. The local studio static mode never sends the user's original photos to a server. It keeps them in memory, does not store identifiers or EXIF metadata, and emits a new PNG through Canvas. Optional AI mode is explicitly opt-in; it sends resized images to the configured provider, which may have its own data retention terms. Do not publish source photos without permission.
 
 ## Development
 
