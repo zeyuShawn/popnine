@@ -12,11 +12,6 @@
   <img src="assets/introduction.jpg" width="100%" alt="九张输入示例照片合成为 PopNine 立体海报的实际过程">
 </div>
 
-<div align="center">
-  <img src="assets/demo-poster.jpg" width="375" alt="PopNine 实际生成的九图盲盒海报">
-  <p><i>PopNine v0.1 实际输出 · 示例图片均为独立生成素材</i></p>
-</div>
-
 ## PopNine 是什么？
 
 相比固定九宫格，PopNine 将 4–12 张照片依照视觉重量、细节密度和比例，自适应排列为错落的 Bento 网格。通过主体轮廓、前后遮挡、材质与接触阴影构建裸眼立体错觉，以中央潮玩作为视觉焦点，适用于年度回忆、旅行、城市与山野主题。
