@@ -12,11 +12,6 @@
   <img src="assets/introduction.jpg" width="100%" alt="Nine example input photos arranged into the actual PopNine poster">
 </div>
 
-<div align="center">
- <img src="assets/demo-poster.jpg" width="375" alt="Actual browser-rendered example with nine photos and a central collectible">
- <p><i>Actual PopNine v0.1 output · synthetic demonstration photos</i></p>
-</div>
-
 ## What is PopNine?
 
 Your memories deserve more than a uniform nine-square grid. PopNine balances an asymmetric Bento layout around one central toy, using the actual pixels of your photos. A deterministic composition engine scores visual weight, detail and aspect ratio; foreground outlines create layered, out-of-bounds depth. The default experience runs entirely in your browser. An optional local backend accepts your own configured multimodal and image-model endpoints.
