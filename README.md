@@ -3,7 +3,13 @@
   <h1>PopNine</h1>
   <h3>Make your memories pop.</h3>
   <p>Turn 4–12 photos into a playful 2.5D collage with lacquered frames, pop-out subjects, and a blind-box collectible.</p>
-  <p><b>Local-first</b> · <b>No account</b> · <b>PNG export</b> · <b>English / 中文</b></p>
+  <p><b>Local-first</b> · <b>No account</b> · <b>PNG export</b> · <b>English / 中文 / 日本語 documentation</b></p>
+  <p><b>English</b> | <a href="README.zh-CN.md">简体中文</a> | <a href="README.ja.md">日本語</a></p>
+  <p><a href="https://zeyushawn.github.io/popnine/"><b>Open PopNine Studio ↗</b></a></p>
+</div>
+
+<div align="center">
+  <img src="assets/introduction.jpg" width="100%" alt="Nine example input photos arranged into the actual PopNine poster">
 </div>
 
 <div align="center">
@@ -64,7 +70,7 @@ flowchart TD
  E --> I[2400 × 3200 PNG]
 ```
 
-The original image is the base layer; no full-scene regeneration. See [architecture](docs/architecture.md), [AI setup](docs/ai.md), [skill](skill/SKILL.md), and [中文说明](docs/README.zh-CN.md).
+The original image is the base layer; no full-scene regeneration. See [architecture](docs/architecture.md), [AI setup](docs/ai.md), [skill](skill/SKILL.md), and [简体中文](README.zh-CN.md) and [日本語](README.ja.md).
 
 ## Privacy and transparency
 
@@ -84,7 +90,7 @@ For browser smoke coverage, install Playwright and Chromium, run `python serve.p
 - Higher-quality open-source foreground segmentation and soft alpha mattes.
 - Expanded interchangeable character and frame materials.
 - Model output quality evaluation against source appearance.
-- Publish the static studio demo via GitHub Pages after review.
+- Improve static studio accessibility and extend localization.
 
 MIT license for source code. The demo artwork is generated for this project; see [asset notes](assets/README.md).
 
