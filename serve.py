@@ -57,7 +57,7 @@ class Server(SimpleHTTPRequestHandler):
     def do_GET(self):
         # Only intended public studio assets; don't expose hidden files or local uploads.
         p=urlparse(self.path).path
-        if p not in ('/','/index.html','/style.css','/app.js','/engine.js') and not re.fullmatch(r'/assets/(?:photo-[1-9]\.jpg|cat\.webp|logo\.svg)',p):
+        if p not in ('/','/index.html','/guide.css','/guide.js','/studio.html','/style.css','/app.js','/engine.js') and not re.fullmatch(r'/assets/(?:photo-[1-9]\.jpg|cat\.webp|logo\.svg|introduction\.jpg)',p):
             self.send_error(404);return
         super().do_GET()
     def do_POST(self):

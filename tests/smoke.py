@@ -6,7 +6,7 @@ with sync_playwright() as p:
  browser=p.chromium.launch(executable_path=os.environ.get('POP_CHROMIUM'),args=['--no-sandbox'])
  page=browser.new_page(viewport={'width':1280,'height':900},accept_downloads=True)
  errors=[];page.on('pageerror',lambda e:errors.append(str(e)))
- page.goto('http://127.0.0.1:8765')
+ page.goto('http://127.0.0.1:8765/studio.html')
  page.locator('#count').wait_for()
  page.wait_for_function("document.querySelector('#count').textContent === '9 / 12' && !document.querySelector('#download').disabled")
  page.wait_for_timeout(500)
