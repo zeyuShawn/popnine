@@ -26,6 +26,10 @@ with sync_playwright() as p:
         page.locator('#language').select_option(language)
         assert expected in page.locator('#promptText').input_value()
     page.locator('#language').select_option('zh')
+    assert page.locator('.hero-tagline').is_visible()
+    assert page.locator('.hero-tagline').inner_text()=='Make your memories pop.'
+    assert '访问zeyuShawn的Github项目' in page.locator('.hero .outline').inner_text()
+    assert page.locator('.hero .lead').inner_text()=='将 4–12 张照片组合成一个 2.5D 盲盒海报：立体烤漆相框、裸眼3D，以及一只盲盒小猫。'
     page.locator('#count').select_option('4')
     assert '4 张原始照片' in page.locator('#promptText').input_value()
     page.screenshot(path=str(root/'test-output/guide-desktop.png'),full_page=True)
